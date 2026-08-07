@@ -100,8 +100,8 @@ I also participate in mathematics and technology competitions, including project
 
 ## Links
 
-LinkedIn: [add link]
+LinkedIn: https://www.linkedin.com/in/harry-smalley-156219341/
 
-Portfolio: [add link]
+Portfolio: https://pne35.github.io/HarrySmalley/
 
 GitHub: https://github.com/pne35
