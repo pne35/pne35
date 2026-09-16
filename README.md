@@ -1,107 +1,56 @@
 # Harry Smalley
 
-## Software Engineering Student | Systems | Cybersecurity | Machine Learning
+### Mathematics & Computing Student · Systems · Cybersecurity · Machine Learning
 
-Hi, I'm Harry.
+I like understanding what happens underneath an abstraction, so I build things from the underlying mechanics rather than only using high-level tools.
 
-I'm an A-Level student at Lancaster University School of Mathematics studying Mathematics, Further Mathematics and Computer Science (predicted A*A*A*).
-
-I enjoy building software that combines mathematical thinking with practical engineering, particularly in:
-
-- Systems programming
-- Cybersecurity
-- Machine learning
-- Quantitative computing
-
-I am currently interested in software engineering degree apprenticeships and opportunities where I can contribute to challenging technical problems.
-
----
+My projects range from Linux raw packet capture and network intrusion detection to financial transaction processing and software I built to run my tutoring business.
 
 ## Featured Projects
 
-### 🔐 Edge AI Intrusion Detection System
+### 🔐 Edge AI Intrusion Detection
 
-A lightweight Network Intrusion Detection System built for edge environments.
+A lightweight network intrusion detection system using Linux `AF_PACKET` raw sockets, custom packet parsing, stateful traffic features and a Random Forest classifier.
 
-Features:
+**Python · Linux · Networking · Scikit-learn**
 
-- Linux AF_PACKET raw socket packet capture
-- Stateful network feature engineering
-- Machine learning based threat detection
-- Real-time packet analysis
-- Performance benchmarking
+### 🛡️ Offline PCAP Security Auditor
 
-Technologies:
+A from-scratch network security analysis tool for PCAP/PCAPNG files, including packet parsing, protocol analysis, network mapping and anomaly detection.
 
-`Python` `Linux` `Scikit-learn` `Networking` `Machine Learning`
-
----
+**Python · Networking · PCAP · PyQt**
 
 ### 📚 Tutoring Tools
 
-A Python toolkit built to manage my GCSE Maths tutoring business.
+A Python CLI I built to manage the operational side of my GCSE Maths tutoring business, including clients, sessions, payments and earnings.
 
-Features:
+**Python · CLI · JSON · Data management**
 
-- Client management
-- Session tracking
-- Earnings analytics
-- Progress tracking
+### 💳 Midas Transaction Processing Engine
 
-Built to solve a real operational problem managing multiple students.
+An event-driven Java/Spring Boot system using Kafka, JPA/H2 and REST APIs to process and query financial transactions.
 
-Technologies:
+**Java · Spring Boot · Kafka · SQL**
 
-`Python` `CLI Development` `JSON`
+## Interests
 
----
-
-### 💳 JPMorgan Midas Transaction Processing Engine
-
-An event-driven financial transaction system built using:
-
-- Spring Boot
-- Apache Kafka
-- REST APIs
-- H2 database
-
-Exploring scalable backend engineering and financial technology systems.
-
----
+- Systems engineering
+- Cybersecurity and networking
+- Machine learning
+- Algorithms and mathematical computing
+- Low-level implementation and understanding how systems work
 
 ## Technical Skills
 
-### Languages
+**Languages:** Python · Java · C# · Luau
 
-Python  
-C#  
-Java  
-Luau  
-
-### Technologies
-
-Linux  
-Git  
-Docker  
-Kafka  
-SQL  
-Machine Learning  
-Networking  
-
----
+**Technologies:** Linux · Git · Docker · Kafka · SQL · Scikit-learn · TCP/IP
 
 ## Beyond Coding
 
-Outside software engineering, I run a GCSE Maths tutoring business where I teach students, manage clients and develop tools to improve operations.
-
-I also participate in mathematics and technology competitions, including projects involving machine learning, finance and engineering.
-
----
+I also run a GCSE Maths tutoring business and compete in mathematics and technology competitions. I enjoy projects where mathematical ideas have to become working software.
 
 ## Links
 
-LinkedIn: https://www.linkedin.com/in/harry-smalley-156219341/
-
-Portfolio: https://pne35.github.io/HarrySmalley/
-
-GitHub: https://github.com/pne35
+- [Portfolio](https://pne35.github.io/HarrySmalley/)
+- [LinkedIn](https://www.linkedin.com/in/harry-smalley-156219341/)
