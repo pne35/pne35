@@ -8,25 +8,25 @@ My projects range from Linux raw packet capture and network intrusion detection 
 
 ## Featured Projects
 
-### 🔐 Edge AI Intrusion Detection
+### Edge AI Intrusion Detection
 
 A lightweight network intrusion detection system using Linux `AF_PACKET` raw sockets, custom packet parsing, stateful traffic features and a Random Forest classifier.
 
 **Python · Linux · Networking · Scikit-learn**
 
-### 🛡️ Offline PCAP Security Auditor
+### Offline PCAP Security Auditor
 
 A from-scratch network security analysis tool for PCAP/PCAPNG files, including packet parsing, protocol analysis, network mapping and anomaly detection.
 
 **Python · Networking · PCAP · PyQt**
 
-### 📚 Tutoring Tools
+### Tutoring Tools
 
 A Python CLI I built to manage the operational side of my GCSE Maths tutoring business, including clients, sessions, payments and earnings.
 
 **Python · CLI · JSON · Data management**
 
-### 💳 Midas Transaction Processing Engine
+### Midas Transaction Processing Engine
 
 An event-driven Java/Spring Boot system using Kafka, JPA/H2 and REST APIs to process and query financial transactions.
 
